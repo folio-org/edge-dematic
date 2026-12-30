@@ -1,3 +1,8 @@
+## 3.1.0 IN PROGRESS
+
+### Tech Debt
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([EDGDEMATIC-147](https://folio-org.atlassian.net/browse/EDGDEMATIC-147))
+
 ## 3.0.0 2026-04-17
 
 ### Breaking changes
